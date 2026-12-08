@@ -299,6 +299,7 @@ Al tocar un botón, Mushi hace lo mismo que con el comando escrito, te lo confir
 | `/config` | Abrir el portal de configuración |
 | `/actualizar comprobar` | Ver si hay una versión nueva (`/actualizar` a secas explica todas las opciones) |
 | `/reiniciar` | Reiniciarlo (cuando vuelve a estar en marcha, te avisa) |
+| `/wifi canales` | Mira qué canales usan las redes de los vecinos y te dice si conviene cambiar el canal del router (y a cuál). Es solo información: Mushi no puede cambiarlo; se cambia en la configuración del router o pidiéndoselo a tu compañía de Internet. También sale en `/test`, en `/status` y al elegir tu red en el portal |
 | `/apagar` | Apagar la pantalla hasta tocar el botón (`/apagar 3h` durante 3 horas) |
 | `/salida` | Ver las notas grabadas que esperan a enviarse |
 | `/log hoy` · `/log ayer` | El registro técnico de hoy o de ayer, como archivo, por privado (para el soporte) |
